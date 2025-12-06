@@ -1,0 +1,26 @@
+{
+    "John": {
+        "phone": "1297862340",
+        "email": "john@io.com"
+    },
+    "Doe": {
+        "phone": "9272675311",
+        "email": "doe@io.com"
+    },
+    "Miu": {
+        "phone": "1873926290",
+        "email": "miu@io.com"
+    },
+    "lin": {
+        "phone": "9825402903",
+        "email": "lin@io.com"
+    },
+    "M.lee": {
+        "phone": "2348573902",
+        "email": "M.lee@io.com"
+    },
+    "Madame.M": {
+        "phone": "9456783929",
+        "email": "Madame@io.com"
+    }
+}
